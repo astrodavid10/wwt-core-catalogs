@@ -1,21 +1,35 @@
+# Chandra feed: hand-off
 
-## 2026-12-19: releases since the first batch
+## 2026-11-14: first batch (2018–2026 photo-album releases)
 
-`pipeline.py refresh` (code from the `jwst-update-2026-12b` branch, which has the `sidecar_image_wcs` parity fix) found four photo-album releases newer than 2026-11-14:
+### What exists
 
-| id | release | decision |
-|---|---|---|
-| `2026-tycho` | Tycho's SNR, X-ray + H-alpha + radio, 9.5′ (2026-11-30) | **Published** as "Tycho's Supernova Remnant (2026)" |
-| `2026-doubleagn` | MG B2016+112 (2026-12-09) | Rejected: artist's concept with a small X-ray/IR inset |
-| `2026-sonify12` | Sonification collection (2026-11-17) | Rejected: four-panel collage |
-| `2026-winter` | "Winter Festival" (2026-12-16) | Rejected: four-panel collage |
+- **Image source.** `corepipe/chandra.py`, `source_type: chandra`, config in `corepipe-config.yaml`.
+  - Candidates are `<year>-<slug>` from `chandra.harvard.edu/photo/YYYY/`.
+  - `fetch` downloads the release's full TIFF, plus the small JPEG as an alternative AVM source, and the fact sheet. The fact sheet goes into `metadata.json` as Title, Credit, Description, `facts`.
+  - `process` places the image from `wcs/<id>.fits` (a registered WCS file) if present. Otherwise it uses embedded AVM, but only an AVM set consistent with the actual TIFF: matching aspect, square pixels, TAN/SIN.
+- **Tiles.** 64 scenes, 1.4 GB, in `processed/<id>/`, with upload-ready `index.wtml` (https URLs, `Xcorepipe_ids=chandra|<id>`, `BandPass="XRay"`). The merged batch is `_merge/chandra-new-2026-11-merged.wtml` (64 places, 0 text artifacts).
+- **Manifest.** `_batch_2026-11.csv` lists, per scene:
+  - name;
+  - all bands, for `Xbands` at ingest;
+  - where its WCS came from;
+  - whether the black-border fix was applied;
+  - tile size;
+  - existing Chandra imagesets of the same field, so you can decide whether the new scene replaces or adds to them.
 
-- **Tycho placement.** `register.py` matched it to the CDA HiPS (90 inliers, rms 0.8″, 0.203″/px; log in `wcs/_register_log_2026-12.csv`). The TIFF's own PinpointWCS AVM agrees to 1.7″. The `overlay_check.py` DSS score is 0.10 (chance 0.005): it's low because the image shows only a sparse subset of stars, but the bright stars sit on their DSS counterparts in the overlay.
-- **Tiles.** 3,200 × 3,200 px, 283 files, 23 MB. Level-0 tile compared with the press JPEG: not mirrored. The edges are speckled sky, not a padding frame, so `nodata_alpha.py` was not applied.
-- **Text.** The release credit also lists the movie layers; the still's credit keeps only X-ray, H-alpha, radio and image processing.
-- **Ingest.** Prepended to `catfiles/studieschandra.yml` under a new "2026-12" comment (the prepend drops comments, so they were restored by hand). `apply_bands_to.py` gave `Multi` with `Xbands="XRay,Visible,HydrogenAlpha,Radio"`, dominant XRay. Chandra Studies now emits 452 places.
-- **Same field, flagged, not removed:** Tycho's SNR (2009); Chandra 2016/tycho; Tycho's Supernova Remnant (2002, 2005, 2011, 2019, 2023). The 2026 image is a distinct composite (new colour treatment, adds VLA radio and the H-alpha filaments).
-pt only where nothing better exists and it agrees with the fact sheet.
+### Why most of the batch needed registration
+
+Chandra's AVM in 2018+ TIFFs is unreliable:
+
+- 22 of the 42 releases the assessment called "easy" carry AVM written for another crop or size.
+- Some have outright errors:
+  - `2021-gcenter` is in Galactic coordinates with no frame tag;
+  - `2021-nclump` has Dec −0.53 instead of −52.69;
+  - `2026-reaper` has the Dec sign flipped;
+  - several scales are off by 2–5×.
+- The fact sheets also have errors: NGC 6099's RA is 17′ off, and the fact-sheet field size is wrong about a third of the time.
+
+So every image went through `_assessment/scripts/register.py`, and AVM was kept only where nothing better exists and it agrees with the fact sheet.
 
 ### How register.py works
 
@@ -89,3 +103,20 @@ $WWTPY ~/.claude/skills/wwt-catalog-update/scripts/build_deliverable.py . <ids> 
 ```
 
 Windows note: background shells may lack the home variables, which makes astropy and the wwt env fail with "Could not determine home directory". The wrapper scripts export `USERPROFILE`, `HOMEDRIVE` and `HOMEPATH`.
+
+## 2026-12-19: releases since the first batch
+
+`pipeline.py refresh` (code from the `jwst-update-2026-12b` branch, which has the `sidecar_image_wcs` parity fix) found four photo-album releases newer than 2026-11-14:
+
+| id | release | decision |
+|---|---|---|
+| `2026-tycho` | Tycho's SNR, X-ray + H-alpha + radio, 9.5′ (2026-11-30) | **Published** as "Tycho's Supernova Remnant (2026)" |
+| `2026-doubleagn` | MG B2016+112 (2026-12-09) | Rejected: artist's concept with a small X-ray/IR inset |
+| `2026-sonify12` | Sonification collection (2026-11-17) | Rejected: four-panel collage |
+| `2026-winter` | "Winter Festival" (2026-12-16) | Rejected: four-panel collage |
+
+- **Tycho placement.** `register.py` matched it to the CDA HiPS (90 inliers, rms 0.8″, 0.203″/px; log in `wcs/_register_log_2026-12.csv`). The TIFF's own PinpointWCS AVM agrees to 1.7″. The `overlay_check.py` DSS score is 0.10 (chance 0.005): it's low because the image shows only a sparse subset of stars, but the bright stars sit on their DSS counterparts in the overlay.
+- **Tiles.** 3,200 × 3,200 px, 283 files, 23 MB. Level-0 tile compared with the press JPEG: not mirrored. The edges are speckled sky, not a padding frame, so `nodata_alpha.py` was not applied.
+- **Text.** The release credit also lists the movie layers; the still's credit keeps only X-ray, H-alpha, radio and image processing.
+- **Ingest.** Prepended to `catfiles/studieschandra.yml` under a new "2026-12" comment (the prepend drops comments, so they were restored by hand). `apply_bands_to.py` gave `Multi` with `Xbands="XRay,Visible,HydrogenAlpha,Radio"`, dominant XRay. Chandra Studies now emits 452 places.
+- **Same field, flagged, not removed:** Tycho's SNR (2009); Chandra 2016/tycho; Tycho's Supernova Remnant (2002, 2005, 2011, 2019, 2023). The 2026 image is a distinct composite (new colour treatment, adds VLA radio and the H-alpha filaments).

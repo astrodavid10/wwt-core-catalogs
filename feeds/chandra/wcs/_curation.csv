@@ -1,8 +1,8 @@
-2026-tycho,publish,registered to CDA HiPS (90 inliers; rms 0.8"); agrees with embedded PinpointWCS AVM to 1.7"; DSS overlay checked by eye
-2026-doubleagn,reject,artist's concept with an X-ray/IR inset
-2026-sonify12,reject,four-panel sonification collage
-2026-winter,reject,four-panel holiday collage
-ase)
+id,decision,reason
+2018-imbhs,reject,COSMOS mosaic with illustration inset; registration did not match DSS
+2020-terzan5,reject,side-by-side optical/X-ray panels
+2021-sonify3,reject,collage of several objects (sonification release)
+2021-sonify4,reject,collage of several objects (sonification release)
 2024-timelapse,reject,side-by-side panels
 2026-250th,reject,collage of several objects
 2020-sonify2,reject,collage of several objects (sonification release)
@@ -22,3 +22,7 @@ ase)
 2025-ngc6099,hold,labelled inset (AVM placement; fact-sheet RA wrong)
 2021-j1818,hold,registration (WISE; rms 2.6") not confirmable by eye
 2021-sgrae,hold,registration (2MASS) not confirmable by eye
+2026-tycho,publish,registered to CDA HiPS (90 inliers; rms 0.8"); agrees with embedded PinpointWCS AVM to 1.7"; DSS overlay checked by eye
+2026-doubleagn,reject,artist's concept with an X-ray/IR inset
+2026-sonify12,reject,four-panel sonification collage
+2026-winter,reject,four-panel holiday collage
