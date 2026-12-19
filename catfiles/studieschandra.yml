@@ -1,5 +1,7 @@
 browseable: true
 children:
+# 2026-12 Chandra feed (photo-album releases since 2026-11-14):
+- place 98430800-9d79-4e6a-92c1-813ede0da44a
 # 2026-11 Chandra feed (2018-2026 photo-album releases, registered):
 - place d890af84-23f1-4ccd-a919-2b478b89b9e1
 - place b01e8024-e951-4a35-bdd2-78c47d35cec5

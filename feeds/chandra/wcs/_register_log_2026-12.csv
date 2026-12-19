@@ -1,0 +1,2 @@
+id,result,ref,inliers,rms_arcsec,px_arcsec,rms_px,scale_vs_factsheet,tried
+2026-tycho,ok,cda-hips,90,0.806,0.2027,3.98,1.14,"seed0 x1 cda-hips: rejected {'ref': 'cda-hips', 'inliers': 69, 'matches': 286, 'rms_arcsec': 0.607, 'px_arcsec': 0.2026, 'rms_px': 3.0, 'scale_vs_factsheet': 1.14} / x2 cda-hips: ok {'ref': 'cda-hips', 'inliers': 90, 'matches': 149, 'rms_arcsec': 0.806, 'px_arcsec': 0.2027, 'rms_px': 3.98, 'scale_vs_factsheet': 1.14}"

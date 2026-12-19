@@ -9912,6 +9912,37 @@ The active galaxy NGC 1275 lies at the center of the cluster of galaxies known a
   </ImageSet>
   <ImageSet
     BandPass="Multi"
+    BaseDegreesPerTile="0.2304525561697024"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="6.3286252644773"
+    CenterY="64.13664744999"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Tycho's Supernova Remnant (2026)"
+    OffsetX="-0.0012234235995124952"
+    OffsetY="0.00451447315820127"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-0.060350080738707804"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="4"
+    Url="https://data1.wwtassets.org/feeds/chandra/2026-tycho/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xbands="XRay,Visible,HydrogenAlpha,Radio"
+    Xcorepipe_ids="chandra|2026-tycho"
+    Xcxstatus="skip"
+    Xdominant_band="XRay"
+  >
+    <Credits>X-ray: NASA/CXC/SAO; Optical (H-alpha): NSF/NOIRLab/WIYN; Radio: NSF/NRAO/VLA; Image Processing: NASA/CXC/SAO/P. Edmonds</Credits>
+    <CreditsUrl>https://chandra.harvard.edu/photo/2026/tycho/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/chandra/2026-tycho/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
     BaseDegreesPerTile="0.22797248875888643"
     BaseTileLevel="0"
     BottomsUp="False"

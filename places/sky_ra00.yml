@@ -3177,6 +3177,29 @@ ra_hr: 0.8864127343803115
 thumbnail: https://data1.wwtassets.org/feeds/chandra/2024-snr1181/thumb.jpg
 zoom_level: 1.052211259051628
 ---
+_uuid: 98430800-9d79-4e6a-92c1-813ede0da44a
+classification: ''
+constellation: CAS
+cxstatus: skip
+data_set_type: Sky
+dec_deg: 64.14116159688218
+description: 'Four and a half centuries after a star exploded, astronomers have acquired
+  a new movie of the supernova’s aftermath. They have shown that the blast wave from
+  the supernova is rumbling outwards at about five million miles per hour and have
+  laid the basis for a deeper understanding of the star’s demise.
+
+
+  In 1572, Danish astronomer Tycho Brahe noted the presence of a “new star.” The supernova
+  was so bright that it was visible during the day for about two weeks. Today, scientists
+  know that this event was caused by an explosion involving a white dwarf star, or
+  a pair of white dwarf stars, in our galaxy. White dwarf stars are left behind after
+  a star like the Sun evolves into a red giant and then blows away its outer material.'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/chandra/2026-tycho/L{1}X{2}Y{3}.png
+name: Tycho's Supernova Remnant (2026)
+ra_hr: 0.4220946252010512
+thumbnail: https://data1.wwtassets.org/feeds/chandra/2026-tycho/thumb.jpg
+zoom_level: 1.8364188069773157
+---
 _uuid: 9b293a80-eb1c-4655-b0cb-2965f681d92e
 classification: ''
 constellation: TUC

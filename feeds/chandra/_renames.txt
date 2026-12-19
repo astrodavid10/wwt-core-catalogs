@@ -13,3 +13,4 @@
 2026-30dor=Tarantula Nebula (2026)
 2026-kepler=Kepler's Supernova Remnant (2026)
 2024-guitar=Guitar Nebula
+2026-tycho=Tycho's Supernova Remnant (2026)
