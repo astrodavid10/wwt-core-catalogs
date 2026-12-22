@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Large Magellanic Cloud Bar" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="DOR" DataSetType="Sky" Dec="-69.50666524450202" Magnitude="0" Name="Large Magellanic Cloud Bar" Opacity="100" RA="5.355854921063999" Rotation="0" Thumbnail="thumb.jpg" ZoomLevel="9.714972514145073">
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="2.0024911248169066" BaseTileLevel="0" BottomsUp="False" CenterX="80.33782381596" CenterY="-69.506665244502" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Large Magellanic Cloud Bar" OffsetX="1.527779483655477e-05" OffsetY="-1.527779483655477e-05" Projection="Tan" QuadTreeMap="" Rotation="82.14281753744582" Sparse="True" StockSet="False" TileLevels="8" Url="{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <ThumbnailUrl>thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

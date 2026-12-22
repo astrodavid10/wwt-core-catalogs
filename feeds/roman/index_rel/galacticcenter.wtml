@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Milky Way Galactic Center" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="SGR" DataSetType="Sky" Dec="-28.947767228654705" Magnitude="0" Name="Milky Way Galactic Center" Opacity="100" RA="17.799939907159036" Rotation="0" Thumbnail="thumb.jpg" ZoomLevel="33.60358833333824">
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="4.004977777778363" BaseTileLevel="0" BottomsUp="False" CenterX="269.012781144" CenterY="-28.4497401326" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Milky Way Galactic Center" OffsetX="-1.31589027777797" OffsetY="-1.280048611111298" Projection="Tan" QuadTreeMap="" Rotation="119.56351499999981" Sparse="True" StockSet="False" TileLevels="9" Url="{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Credits>Space Telescope Science Institute Office of Public Outreach</Credits>
+        <Description>{"shape": [107819, 97501, 3]}</Description>
+        <ThumbnailUrl>thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

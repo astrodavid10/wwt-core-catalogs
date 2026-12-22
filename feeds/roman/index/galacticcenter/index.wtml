@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Milky Way Galactic Center" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="SGR" DataSetType="Sky" Dec="-28.947767228654705" Magnitude="0" Name="Milky Way Galactic Center" Opacity="100" RA="17.799939907159036" Rotation="0" Thumbnail="https://data1.wwtassets.org/cosmicds-data/galacticcenter/thumb.jpg" ZoomLevel="33.60358833333824">
+    <Description>This mosaic from NASA’s Nancy Grace Roman Space Telescope contains a staggering 300 million stars. It stitches together 28 Roman fields of view to showcase a broad chunk of the centermost portion of the Milky Way, focusing in on the crowded core of our galaxy. Roman will revisit part of this region repeatedly as part of its upcoming Galactic Bulge Time-Domain Survey to provide one of the deepest views ever into the heart of our galaxy. Monitoring hundreds of millions of stars will reveal tell-tale flickers that betray the presence of planets, distant stars, small icy objects that haunt the outskirts of our solar system, isolated black holes, and more. No other telescope has both a large enough view and sharp enough infrared vision to distinguish individual stars and monitor enough of them to reveal planets on as large a scale as Roman will.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="IR" BaseDegreesPerTile="4.004977777778363" BaseTileLevel="0" BottomsUp="False" CenterX="269.012781144" CenterY="-28.4497401326" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Milky Way Galactic Center" OffsetX="-1.31589027777797" OffsetY="-1.280048611111298" Projection="Tan" QuadTreeMap="" Rotation="119.56351499999981" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/cosmicds-data/galacticcenter/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://science.nasa.gov/asset/roman/galactic-center/</CreditsUrl>
+        <Description>{"shape": [107819, 97501, 3]}</Description>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/galacticcenter/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

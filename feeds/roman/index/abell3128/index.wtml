@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Abell 3128" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="HOR" DataSetType="Sky" Dec="-52.591613478243005" Magnitude="0" Name="Abell 3128" Opacity="100" RA="3.5099759489095335" Rotation="0" Thumbnail="https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg" ZoomLevel="6.471542502348151">
+    <Description>This deep-field image from NASA’s Nancy Grace Roman Space Telescope centers on Abell 3128, a galaxy cluster with a few hundred members located about 800 million light-years away. It’s the only one of Roman’s first images that includes detailed wavelength patterns called spectra, which encode a wealth of information about cosmic objects such as their distance and composition. A handful of foreground stars in our own galaxy, easily visible by their pointy diffraction spikes, photobomb hundreds of thousands of galaxies strewn throughout the background. The spiky star patterns appear because of the way bright light sources interact with the telescope’s primary mirror and struts that support the secondary mirror. The wide variety of galaxies represented, some of which can be seen interacting with each other, showcases how Roman will study galaxy demographics. The image captures a small section of the cosmic web, which Roman will image a much larger portion of as part of its upcoming High-Latitude Wide-Area Survey to probe dark matter and dark energy. Displaying the future survey at full resolution would require more than half a million 4K televisions — enough to cover 45 city blocks.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="IR" BaseDegreesPerTile="0.9900070248223353" BaseTileLevel="0" BottomsUp="False" CenterX="52.649639233643" CenterY="-52.591613478243" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Abell 3128" Projection="Tan" QuadTreeMap="" Rotation="-75.47796714578351" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/cosmicds-data/abell3128/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Credits>NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://science.nasa.gov/asset/roman/abell-3128/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

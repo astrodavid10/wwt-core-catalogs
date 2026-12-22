@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Fornax A (NGC 1316)" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="FOR" DataSetType="Sky" Dec="-37.247199598191" Magnitude="0" Name="Fornax A (NGC 1316)" Opacity="100" RA="3.378778303931733" Rotation="0" Thumbnail="thumb.jpg" ZoomLevel="6.225854638336027">
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="1.001244654315546" BaseTileLevel="0" BottomsUp="False" CenterX="50.681674558976" CenterY="-37.247199598191" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Fornax A (NGC 1316)" OffsetX="1.5277780980156647e-05" Projection="Tan" QuadTreeMap="" Rotation="-57.02596112803168" Sparse="True" StockSet="False" TileLevels="7" Url="{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <ThumbnailUrl>thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

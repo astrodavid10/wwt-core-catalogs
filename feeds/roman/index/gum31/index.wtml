@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Gum 31 in the Carina Nebula" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="CAR" DataSetType="Sky" Dec="-58.57641600347699" Magnitude="0" Name="Gum 31 in the Carina Nebula" Opacity="100" RA="10.637011999134668" Rotation="0" Thumbnail="https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg" ZoomLevel="8.852939403797084">
+    <Description>This billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope captures a star-studded section of the Carina Nebula Complex. While it would have taken previous telescopes over a month to cover such a large swath in similar resolution, Roman assembled this mini mosaic in just 9 hours. The observatory’s infrared vision helps astronomers peer through dust that blocks optical telescopes, revealing more of the nebula’s structure. Near the center of the image, massive stars blasting high-energy radiation have sculpted a bubble, called Gum 31. Scattered all around it throughout the mosaic, millions of colorful stars with splintery diffraction spikes speckle the nebula’s billowing clouds of dust and gas. In the coming years, Roman will view the entire nebula as well as its surroundings, including a 10,000 light-year-long swath of the spiral arm it resides in, as part of the mission’s Galactic Plane Survey.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="IR" BaseDegreesPerTile="2.0024291911790444" BaseTileLevel="0" BottomsUp="False" CenterX="159.55517998702" CenterY="-58.576416003477" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Gum 31 in the Carina Nebula" Projection="Tan" QuadTreeMap="" Rotation="79.71775960115177" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/cosmicds-data/gum31/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://science.nasa.gov/asset/roman/carina-nebula-complex/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

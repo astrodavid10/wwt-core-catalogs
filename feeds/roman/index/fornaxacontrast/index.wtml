@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Fornax A (NGC 1316) (extra contrast)" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="FOR" DataSetType="Sky" Dec="-37.247199598191" Magnitude="0" Name="Fornax A (NGC 1316) (extra contrast)" Opacity="100" RA="3.378778303931733" Rotation="0" Thumbnail="https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/thumb.jpg" ZoomLevel="6.225854638336027">
+    <Description>This version has extra contrast to bring out fainter structure. This image from NASA’s Nancy Grace Roman Space Telescope showcases a galactic odd couple. Located about 65 million light-years away, the pair includes the textbook spiral galaxy NGC 1317 just right of center and the lenticular galaxy NGC 1316, better known as Fornax A, in the middle. The haze of stars and concentric shells surrounding Fornax A signals a complicated merger history. Since Fornax A has interesting features across the electromagnetic spectrum, from a surplus of exploding stars called type Ia supernovae to radio lobes from its central black hole, it’s an excellent target for different missions to study in a variety of wavelengths. Roman’s broad view helps offer context by capturing the galaxy’s cosmic ecosystem: Other telescopes would have to stitch together over a hundred images across more than a month of observations to cover what Roman captured in just 9 hours in a single frame with similar resolution.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="IR" BaseDegreesPerTile="1.001244654315546" BaseTileLevel="0" BottomsUp="False" CenterX="50.681674558976" CenterY="-37.247199598191" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Fornax A (NGC 1316) (extra contrast)" OffsetX="1.5277780980156647e-05" Projection="Tan" QuadTreeMap="" Rotation="-57.02596112803168" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://science.nasa.gov/asset/roman/fornax-a/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

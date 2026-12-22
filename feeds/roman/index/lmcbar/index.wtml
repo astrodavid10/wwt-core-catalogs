@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Large Magellanic Cloud Bar" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="DOR" DataSetType="Sky" Dec="-69.50666524450202" Magnitude="0" Name="Large Magellanic Cloud Bar" Opacity="100" RA="5.355854921063999" Rotation="0" Thumbnail="https://data1.wwtassets.org/cosmicds-data/lmcbar/thumb.jpg" ZoomLevel="9.714972514145073">
+    <Description>The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory. The Large Magellanic Cloud is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers, making it time-consuming for telescopes with smaller views to observe large sections of it. Roman spent about 28 hours imaging it with all eight filters, amassing 1.4 terabytes of data. The observation captured 10 to 15 million stars, including variable stars that dim and brighten very regularly, along with dense star clusters and a smattering of more distant background galaxies.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="IR" BaseDegreesPerTile="2.0024911248169066" BaseTileLevel="0" BottomsUp="False" CenterX="80.33782381596" CenterY="-69.506665244502" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Large Magellanic Cloud Bar" OffsetX="1.527779483655477e-05" OffsetY="-1.527779483655477e-05" Projection="Tan" QuadTreeMap="" Rotation="82.14281753744582" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/cosmicds-data/lmcbar/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC), Rachel Akeson (Caltech/IPAC), Andrea Bellini (STScI)</Credits>
+        <CreditsUrl>https://science.nasa.gov/asset/roman/large-magellanic-cloud/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/lmcbar/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

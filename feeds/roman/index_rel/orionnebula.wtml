@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Orion Nebula" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="ORI" DataSetType="Sky" Dec="-5.4165547980258" Magnitude="0" Name="Orion Nebula" Opacity="100" RA="5.590314117808466" Rotation="0" Thumbnail="thumb.jpg" ZoomLevel="18.02562335797939">
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="2.0022197167034412" BaseTileLevel="0" BottomsUp="False" CenterX="83.854711767127" CenterY="-5.4165547980258" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Orion Nebula" Projection="Tan" QuadTreeMap="" Rotation="29.888635518427844" Sparse="True" StockSet="False" TileLevels="8" Url="{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <ThumbnailUrl>thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>

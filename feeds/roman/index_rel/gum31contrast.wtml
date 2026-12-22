@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder Browseable="True" Group="Explorer" Name="Gum 31 (extra contrast)" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="CAR" DataSetType="Sky" Dec="-58.57641600347699" Magnitude="0" Name="Gum 31 (extra contrast)" Opacity="100" RA="10.637011999134668" Rotation="0" Thumbnail="thumb.jpg" ZoomLevel="8.852939403797084">
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="2.0024291911790444" BaseTileLevel="0" BottomsUp="False" CenterX="159.55517998702" CenterY="-58.576416003477" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Gum 31 (extra contrast)" Projection="Tan" QuadTreeMap="" Rotation="79.71775960115177" Sparse="True" StockSet="False" TileLevels="8" Url="{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <ThumbnailUrl>thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+</Folder>
